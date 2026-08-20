@@ -1,0 +1,3 @@
+Icon16
+Icon48
+Icon128
